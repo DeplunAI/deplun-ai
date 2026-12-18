@@ -34,6 +34,32 @@ Connect any MCP-compatible client (`2025-03-26` Streamable HTTP) directly to Dep
 
 Standard OpenAI-compatible gateway calls are also supported via `/api/v1/chat/completions`.
 
+
+
+### Live Verification (GET https://deplun.com/mcp)
+
+Verified live endpoint response (`9 tools` & `4 resources`):
+
+```json
+{
+  "ok": true,
+  "protocol": "MCP",
+  "transport": "streamable-http",
+  "protocolVersion": "2025-03-26",
+  "serverInfo": {
+    "name": "deplun-agent-os",
+    "version": "2026.12.18"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true
+  },
+  "tools_count": 9,
+  "resources_count": 4,
+  "agent_card": "https://deplun.com/.well-known/agent.json"
+}
+```
+
 ---
 
 ## Three Core Pillars
