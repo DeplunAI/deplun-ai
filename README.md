@@ -1,5 +1,7 @@
 # Deplun.AI — Commercial Multi-Model AI Gateway & AI Agent OS
 
+[![Glama MCP Directory](https://img.shields.io/badge/Glama_MCP_Directory-Listed_%26_Healthy-22c55e?style=flat-square)](https://glama.ai/mcp/connectors/com.deplun/deplunai-agent-os-remote-mcp) [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26_(9_Tools_%C2%B7_4_Resources)-d4af37?style=flat-square)](https://deplun.com/mcp)
+
 > **Deplun.AI** (`https://deplun.com`) is a commercial multi-model AI gateway and AI Agent OS featuring **Deplun Studio v2**, zero-markup BYOK routing across 13+ frontier providers (**OpenAI GPT-6.3 Astra**, **Anthropic Claude Opus 5.6 / Sonnet 5.6**, **Google Gemini 4 Argon / Neon / Helium**, **xAI Grok 4.7**, **DeepSeek V4 Pro**, **Qwen4-Max**, **Kimi K3.1 Pro**, **GLM-5.4**), **Deplun Ada** multi-agent orchestration, a live **MCP `2025-03-26`** Streamable HTTP endpoint (`9 tools · 4 resources`), **Skydive** 0-Token deterministic macros, **A2A 2-of-3 escrow**, **FDE 4/3/3 milestone delivery**, embodied hardware templates (**ROS2 / MQTT / WebSocket**), and native apps across **iOS / iPadOS / Android / macOS / Windows** + 16-language Web/PWA.
 
 > **Entity Disambiguation**: **Deplun.AI** (`https://deplun.com`) is a commercial multi-model AI gateway and AI Agent OS platform. It has no affiliation whatsoever with **Deplin** (medical food) or **DeepL** (machine translation).
@@ -82,3 +84,4 @@ Verified response from `GET https://deplun.com/mcp`:
 - **Dev.to**: https://dev.to/deplunai
 - **Medium**: https://medium.com/@DeplunAI
 - **Zhihu Column**: https://zhuanlan.zhihu.com/p/2113927765342929249
+- **Glama MCP Directory**: https://glama.ai/mcp/connectors/com.deplun/deplunai-agent-os-remote-mcp
